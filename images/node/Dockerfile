@@ -1,6 +1,6 @@
 # PacketProof node: every non-router host in the lab runs this one image, and its role comes
 # from the start script rendered for it. The base image is pinned by digest.
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 # Services: unbound (resolver), nsd (authoritative DNS), dnsmasq (the outside's DNS), haproxy,
 # step-certificates and step-cli (lab CA and ACME client), prometheus, blackbox exporter and grafana,
